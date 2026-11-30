@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <!-- Victor Blanco
 	 11/11/2026
-	 Final Project Step 3 - Roblox Rewind home page. -->
+	 Final Project Step 5 - Roblox Rewind home page. -->
 <html lang="en">
 <head>
 	<meta charset="UTF-8">
@@ -9,6 +9,7 @@
 	<title>Roblox Rewind | Home</title>
 	<link rel="icon" href="images/favicon.ico?v=2">
 	<link rel="stylesheet" href="styles/main.css">
+	<link rel="stylesheet" href="styles/menu.css">
 </head>
 <body>
 	<header>
@@ -17,11 +18,15 @@
 		<h2>A brief history of Roblox in the 2000s</h2>
 	</header>
 
-	<nav>
+	<nav id="nav_menu">
 		<ul>
-			<li><a href="index.html">Home</a></li>
-			<li><a href="history/index.html">The Beginnings</a></li>
-			<li><a href="history/timeline.html">Timeline</a></li>
+			<li><a href="index.html" class="current">Home</a></li>
+			<li><a href="history/index.html">History</a>
+				<ul>
+					<li><a href="history/index.html">The Beginnings</a></li>
+					<li><a href="history/timeline.html">Timeline</a></li>
+				</ul>
+			</li>
 			<li><a href="games/index.html">Classic Games</a></li>
 			<li><a href="economy/index.html">Avatars &amp; Tix</a></li>
 			<li><a href="gallery/index.html">Gallery</a></li>

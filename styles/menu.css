@@ -1,0 +1,61 @@
+/* Victor Blanco
+   11/11/2026
+   Final Project Step 5 - 2 tier navigation menu for Roblox Rewind. */
+
+#nav_menu {
+    background-color: #1B2A35;
+}
+
+#nav_menu ul {
+    list-style: none;
+    margin: 0;
+}
+
+#nav_menu > ul {
+    display: flex;
+}
+
+#nav_menu > ul > li {
+    flex: 1 1 auto;
+    position: relative;
+}
+
+#nav_menu a {
+    display: block;
+    padding: 0.6em 1em;
+    text-align: center;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+#nav_menu a:link,
+#nav_menu a:visited {
+    color: white;
+    font-weight: normal;
+}
+
+#nav_menu a.current:link,
+#nav_menu a.current:visited {
+    color: #F5CD30;
+    font-weight: bold;
+}
+
+#nav_menu a:hover,
+#nav_menu a:focus {
+    background-color: #0D69AC;
+}
+
+#nav_menu ul ul {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    min-width: 100%;
+    background-color: #1B2A35;
+    z-index: 10;
+}
+
+#nav_menu ul li:hover > ul,
+#nav_menu ul li:focus-within > ul {
+    display: block;
+}

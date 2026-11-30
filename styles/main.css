@@ -1,6 +1,6 @@
 /* Victor Blanco
    11/11/2026
-   Final Project Step 4 - colors, backgrounds, and box model for Roblox Rewind. */
+   Final Project Step 5 - fixed width flexbox page layout for Roblox Rewind. */
 
 * {
     margin: 0;
@@ -61,27 +61,6 @@ header::after {
     content: "";
     display: block;
     clear: both;
-}
-
-nav {
-    background-color: #1B2A35;
-    padding: 0.5em 3%;
-}
-
-nav ul {
-    list-style: none;
-    margin: 0;
-}
-
-nav li {
-    display: inline-block;
-    margin: 0 1.5em 0 0;
-}
-
-nav a:link,
-nav a:visited {
-    color: white;
-    text-decoration: none;
 }
 
 main {
@@ -172,4 +151,57 @@ footer {
 footer a:link,
 footer a:visited {
     color: #F5CD30;
+}
+
+body {
+    width: 1000px;
+    margin: 1.25em auto;
+}
+
+main {
+    display: flex;
+    align-items: flex-start;
+}
+
+#sidebar {
+    flex-basis: 28%;
+    margin-right: 4%;
+}
+
+#content {
+    flex-basis: 68%;
+}
+
+.game {
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 1.5em;
+    padding: 1em;
+    background-color: white;
+    border-left: 6px solid #C4281C;
+}
+
+.game img {
+    width: 200px;
+    margin-right: 1.25em;
+}
+
+.currency {
+    display: flex;
+    align-items: flex-start;
+}
+
+.currency img {
+    width: 120px;
+    margin-right: 4%;
+}
+
+#bc-icon {
+    width: 80px;
+}
+
+#gallery {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1em;
 }
