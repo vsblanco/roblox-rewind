@@ -1,0 +1,162 @@
+/* Victor Blanco
+   11/11/2026
+   Final Project Step 6 - page content styles for Roblox Rewind. */
+
+
+figure {
+    margin-bottom: 1.25em;
+}
+
+figure img {
+    display: block;
+    border: 3px solid #1B2A35;
+    border-radius: 0.4em;
+}
+
+figcaption {
+    font-size: 0.9em;
+    font-style: italic;
+    padding-top: 0.4em;
+}
+
+#gallery {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1em;
+}
+
+#gallery figure {
+    margin-bottom: 0;
+}
+
+.game {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 0.75em;
+    margin-bottom: 1.5em;
+    padding: 1em;
+    background-color: white;
+    border-left: 6px solid #C4281C;
+}
+
+.game h3 {
+    color: #C4281C;
+    margin-bottom: 0.4em;
+}
+
+.game p {
+    margin-bottom: 0.5em;
+}
+
+.currency {
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 1.25em;
+}
+
+.currency img {
+    width: 120px;
+    flex-shrink: 0;
+    margin-right: 4%;
+}
+
+#bc-icon {
+    width: 80px;
+}
+
+dl {
+    margin-bottom: 1.25em;
+}
+
+dt {
+    font-weight: bold;
+    color: #0D69AC;
+}
+
+dd {
+    margin: 0 0 0.75em 1.25em;
+}
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+    margin-bottom: 1.25em;
+    background-color: white;
+}
+
+caption {
+    font-weight: bold;
+    text-align: left;
+    padding-bottom: 0.5em;
+}
+
+th,
+td {
+    padding: 0.5em 0.75em;
+    text-align: left;
+    vertical-align: top;
+    border: 1px solid #A3A2A5;
+}
+
+thead th {
+    color: white;
+    background-color: #0D69AC;
+}
+
+tbody th {
+    white-space: nowrap;
+    background-color: #F5CD30;
+}
+
+tbody tr:nth-child(even) td {
+    background-color: #E5E8EB;
+}
+
+tfoot td {
+    font-size: 0.85em;
+    font-style: italic;
+}
+
+audio {
+    display: block;
+    width: 100%;
+    max-width: 640px;
+    margin-bottom: 1.25em;
+}
+
+#hero {
+    margin-bottom: 1em;
+}
+
+@media (min-width: 640px) {
+    #gallery {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .game {
+        grid-template-columns: 200px 1fr;
+        align-items: start;
+        gap: 1.25em;
+    }
+
+}
+
+@media (max-width: 639px) {
+    thead {
+        display: none;
+    }
+
+    tbody tr {
+        display: flex;
+        flex-wrap: wrap;
+    }
+
+    tbody th {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    tbody td {
+        flex: 1 1 100%;
+    }
+}

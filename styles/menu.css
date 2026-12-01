@@ -1,9 +1,31 @@
 /* Victor Blanco
    11/11/2026
-   Final Project Step 5 - 2 tier navigation menu for Roblox Rewind. */
+   Final Project Step 6 - responsive 2 tier navigation menu for Roblox Rewind. */
+
 
 #nav_menu {
+    position: relative;
     background-color: #1B2A35;
+}
+
+#menu-checkbox {
+    display: none;
+}
+
+#menu-button {
+    display: block;
+    padding: 0.2em 0.6em;
+    color: white;
+    font-size: 1.5em;
+    cursor: pointer;
+}
+
+#menu-button::before {
+    content: "\2630";
+}
+
+#menu-checkbox:checked + #menu-button::before {
+    content: "\2715";
 }
 
 #nav_menu ul {
@@ -12,18 +34,26 @@
 }
 
 #nav_menu > ul {
-    display: flex;
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: #1B2A35;
+    z-index: 10;
 }
 
-#nav_menu > ul > li {
-    flex: 1 1 auto;
+#menu-checkbox:checked ~ ul {
+    display: block;
+}
+
+#nav_menu li {
     position: relative;
+    margin-bottom: 0;
 }
 
 #nav_menu a {
     display: block;
     padding: 0.6em 1em;
-    text-align: center;
     text-decoration: none;
     white-space: nowrap;
 }
@@ -45,12 +75,15 @@
     background-color: #0D69AC;
 }
 
+#nav_menu > ul > li > a:not(:only-child)::after {
+    content: " \25B6";
+}
+
 #nav_menu ul ul {
     display: none;
     position: absolute;
-    top: 100%;
-    left: 0;
-    min-width: 100%;
+    top: 0;
+    left: 100%;
     background-color: #1B2A35;
     z-index: 10;
 }
@@ -58,4 +91,35 @@
 #nav_menu ul li:hover > ul,
 #nav_menu ul li:focus-within > ul {
     display: block;
+}
+
+@media (min-width: 800px) {
+    #menu-button {
+        display: none;
+    }
+
+    #nav_menu > ul,
+    #menu-checkbox:checked ~ ul {
+        display: flex;
+        flex-wrap: wrap;
+        position: static;
+    }
+
+    #nav_menu > ul > li {
+        flex: 1 1 auto;
+    }
+
+    #nav_menu > ul > li > a {
+        text-align: center;
+    }
+
+    #nav_menu > ul > li > a:not(:only-child)::after {
+        content: " \25BC";
+    }
+
+    #nav_menu ul ul {
+        top: 100%;
+        left: 0;
+        min-width: 100%;
+    }
 }
