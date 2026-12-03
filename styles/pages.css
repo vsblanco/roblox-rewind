@@ -1,7 +1,6 @@
 /* Victor Blanco
    11/11/2026
-   Final Project Step 6 - page content styles for Roblox Rewind. */
-
+   Final Project Step 7 - page content styles for the Roblox Rewind site. */
 
 figure {
     margin-bottom: 1.25em;
@@ -124,6 +123,79 @@ audio {
     margin-bottom: 1.25em;
 }
 
+form {
+    padding: 1em;
+    background-color: white;
+    border: 2px solid #A3A2A5;
+    border-radius: 0.5em;
+}
+
+fieldset {
+    border: 2px solid #0D69AC;
+    border-radius: 0.4em;
+    padding: 0.75em 1em;
+    margin-bottom: 1em;
+}
+
+legend {
+    font-weight: bold;
+    color: #0D69AC;
+    padding: 0 0.4em;
+}
+
+form .field {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 0.25em;
+    margin-bottom: 0.75em;
+}
+
+form input[type="text"],
+form input[type="email"],
+form select,
+form textarea {
+    font: inherit;
+    padding: 0.4em;
+    border: 1px solid #635F62;
+    border-radius: 0.25em;
+}
+
+form input:focus,
+form select:focus,
+form textarea:focus {
+    outline: 3px solid #F5CD30;
+}
+
+form input:invalid:not(:placeholder-shown) {
+    border-color: #C4281C;
+}
+
+.choices label {
+    display: block;
+    margin-bottom: 0.3em;
+}
+
+.buttons input {
+    font: inherit;
+    font-weight: bold;
+    padding: 0.5em 1.25em;
+    margin-right: 0.5em;
+    color: white;
+    background-color: #0D69AC;
+    border: 2px solid #1B2A35;
+    border-radius: 0.3em;
+    cursor: pointer;
+}
+
+.buttons input[type="reset"] {
+    background-color: #635F62;
+}
+
+.buttons input:hover,
+.buttons input:focus {
+    background-color: #C4281C;
+}
+
 #hero {
     margin-bottom: 1em;
 }
@@ -139,6 +211,10 @@ audio {
         gap: 1.25em;
     }
 
+    form .field {
+        grid-template-columns: 11em 1fr;
+        align-items: center;
+    }
 }
 
 @media (max-width: 639px) {
